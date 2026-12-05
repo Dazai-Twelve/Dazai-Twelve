@@ -58,8 +58,8 @@
 
 ---
 <p align="center">
-  <a href="https://github.com/DazaiTwelve">
-    <img src="https://github-readme-stats.vercel.app/api?username=DazaiTwelve&hide_border=true&show_icons=true" alt="Rudra's GitHub stats">
+  <a href="https://github.com/Dazai-Twelve">
+    <img src="https://github-readme-stats.vercel.app/api?username=Dazai-Twelve&hide_border=true&show_icons=true" alt="Rudra's GitHub stats">
   </a>
 </p>
 
