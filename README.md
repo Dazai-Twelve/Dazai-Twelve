@@ -10,7 +10,7 @@
 </p>
 
 > [!NOTE]
-> **This is my active GitHub for now.** My original account, **@DazaiTwelve**, was flagged by GitHub's automated system and is hidden while a reinstatement request is under review. Older projects like *NNN_CVE* and *Krishi-Kavach* live there and will be back once it's restored. Until then, everything new lands here.
+> **This is my active GitHub for now.** My original account, **@DazaiTwelve**, was flagged by GitHub's automated system and is hidden while a reinstatement request is under review. My older projects, such as *NNN_CVE* and *Krishi-Kavach*, are moving here, and everything new lands here too.
 
 <p align="center">
   <a href="https://rudra-verma-portfolio.pages.dev"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Portfolio" /></a>
