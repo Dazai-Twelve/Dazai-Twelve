@@ -25,25 +25,16 @@
 </br>
 </br></br>
 </br>
-<h3 aign="center"> # About ME 💬 :</h3>
+<img height="260" alt="GIF" align="right" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/1936.gif?raw=true" />
 
-### - I'm 20 years old CyberSecurity & Artificial Intelligence Enthusiast from India.
+### 💬 About Me
+- 🎓 **B.Tech CS @ Bennett University** (`GPA 9.16/10`)
+- 🛡️ **Software Engineer & Cybersecurity Enthusiast** (**CEH Certified**)
+- 💼 **Software Engineer Intern & Trainee @ Devslane** *(previously Deep-Tech Research @ Weber Innovations)*
+- 📚 **Learning:** Data Structures & Algorithms · Generative Adversarial Networks · CISSP
+- 🎮 **Hobbies:** Gaming Addict · Watching Anime · Reading Light Novels · Hardware Romantizer
 
-<img hight="400" width="500" alt="GIF" align="right" src="https://github.com/Xx-Ashutosh-xX/Xx-Ashutosh-xX/blob/master/assets/1936.gif">
-
-### - Learning :
-- ✨ Data Structures & Algorithms
-- ✨ Generative Adversarial Networks
-- ✨ Trying CISSP
-
-### - Hobbies : 
-- ✨ Gaming Addict
-- ✨ Watching Anime
-- ✨ Reading Light Novels
-- ✨ Hardware Romantizer
-</br>
-</br>
-
+<br clear="both" />
 ---
 
 ### 🛠️ Tech Stack
