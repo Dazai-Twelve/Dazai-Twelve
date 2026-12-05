@@ -75,21 +75,13 @@
 
 ---
 
-### 🏆 Unlocked Side Quests & Fun Facts
-- 🐛 **The Bug Whisperer:** *Once fixed a bug by staring at the code for 45 minutes. The bug surrendered.*
-- 🫠 **Git Blame Survivor:** *Found out the bad code was written by yourself from 3 months ago. Character development.*
-- 🌙 **Midnight Coder:** *Consistently writes the best code after 2 AM. Correlation? Definitely.*
-- 📿 **Stack Overflow Pilgrim:** *Visited Stack Overflow more times than a priest visits church. No shame.*
-- ⚔️ **Ethical Hacker (CEH):** *Certified to break things legally. Parents still don't understand what that means.*
-- 🤖 **Trained an ML model on 25,000+ CVEs.** *It now has commitment issues.*
-- 🦆 **Used Cuckoo Sandbox to analyze malware.** *Sandbox survived. Mostly.*
-- 🙏 **My code is 50% logic, 50% prayers to the compiler.**
+<p align="center">
+  <img src="https://readme-jokes.vercel.app/api?theme=tokyonight&hideBorder" alt="Dev Meme" />
+</p>
 
-### 🚀 Cool Stuff I Built
-- 🛡️ **NNN-CVE** — ML-driven CVE classification across 25K+ CVEs (`92%+` accuracy with PyTorch & BERT)
-- 🦠 **MALSIS-CVE** — Malware behavior analysis mapping Cuckoo Sandbox IOCs → MITRE ATT&CK → CVEs
-- 🌾 **Krishi Kawach** — AI crop disease detector (`40+` diseases, `95%+` accuracy) with Flask + React
-- 🧠 **Autism Detection System** — FastAPI + ViT multi-model screening pipeline (`<1.5s` inference on Docker/GCP)
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Dazai-Twelve&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
 
 <p align="center">
   <a href="https://github.com/Dazai-Twelve">
