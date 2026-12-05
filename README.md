@@ -120,14 +120,11 @@ ask_me:    applied crypto on microcontrollers, PDF parsing, React
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dazai-Twelve&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dazai-Twelve&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Dazai-Twelve&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Dazai-Twelve&theme=tokyonight" alt="Repos per language" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Dazai-Twelve&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dazai-Twelve&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="95%" />
 </p>
 
 <p align="center">
