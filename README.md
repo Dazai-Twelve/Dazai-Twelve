@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Rudra Verma, aka Dazai Twelve, in wobbly letters with googly eyes, above a rubber duck in sunglasses" />
-</p>
+<h1 align="center">Dazai Twelve</h1>
+
+<p align="center">aka <b>Rudra</b>. The first eleven Dazais did not compile.</p>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
