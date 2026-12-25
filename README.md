@@ -115,54 +115,6 @@ Product listing app made for the Devslane internship. Component-based catalogue 
 
 ---
 
-### 🎒 Inventory
-
-**Languages I can yell in**
-
-<p>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/python.svg"><img src="./assets/icons/dark/python.svg" width="90" alt="Python: snek"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/cpp.svg"><img src="./assets/icons/dark/cpp.svg" width="90" alt="C++: pain++"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/c.svg"><img src="./assets/icons/dark/c.svg" width="90" alt="C: segfault"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/java.svg"><img src="./assets/icons/dark/java.svg" width="90" alt="Java: not js"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/typescript.svg"><img src="./assets/icons/dark/typescript.svg" width="90" alt="TypeScript: js + seatbelt"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/javascript.svg"><img src="./assets/icons/dark/javascript.svg" width="90" alt="JavaScript: undefined"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/bash.svg"><img src="./assets/icons/dark/bash.svg" width="90" alt="Bash: rm -rf hope"></picture>
-</p>
-
-**Things I installed once and now live with**
-
-<p>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/react.svg"><img src="./assets/icons/dark/react.svg" width="90" alt="React: re-renders"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/nextjs.svg"><img src="./assets/icons/dark/nextjs.svg" width="90" alt="Next.js: react again"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/tailwind.svg"><img src="./assets/icons/dark/tailwind.svg" width="90" alt="Tailwind: class soup"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/vite.svg"><img src="./assets/icons/dark/vite.svg" width="90" alt="Vite: speedy boi"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/nodejs.svg"><img src="./assets/icons/dark/nodejs.svg" width="90" alt="Node.js: 4 GB folder"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/express.svg"><img src="./assets/icons/dark/express.svg" width="90" alt="Express: choo choo"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/fastapi.svg"><img src="./assets/icons/dark/fastapi.svg" width="90" alt="FastAPI: it is fast"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/flask.svg"><img src="./assets/icons/dark/flask.svg" width="90" alt="Flask: tiny bottle"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/pytorch.svg"><img src="./assets/icons/dark/pytorch.svg" width="90" alt="PyTorch: loss: NaN"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/tensorflow.svg"><img src="./assets/icons/dark/tensorflow.svg" width="90" alt="TensorFlow: wrong shape"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/opencv.svg"><img src="./assets/icons/dark/opencv.svg" width="90" alt="OpenCV: sees stuff"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/mongodb.svg"><img src="./assets/icons/dark/mongodb.svg" width="90" alt="MongoDB: schema? nah"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/docker.svg"><img src="./assets/icons/dark/docker.svg" width="90" alt="Docker: works on mine"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/gcp.svg"><img src="./assets/icons/dark/gcp.svg" width="90" alt="Google Cloud: no bill pls"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/vercel.svg"><img src="./assets/icons/dark/vercel.svg" width="90" alt="Vercel: triangle"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/cloudflare.svg"><img src="./assets/icons/dark/cloudflare.svg" width="90" alt="Cloudflare: it was dns"></picture>
-</p>
-
-**Stuff that blinks, and stuff that snoops (with permission)**
-
-<p>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/arduino.svg"><img src="./assets/icons/dark/arduino.svg" width="90" alt="Arduino: blinky"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/raspberrypi.svg"><img src="./assets/icons/dark/raspberrypi.svg" width="90" alt="Raspberry Pi: not edible"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/linux.svg"><img src="./assets/icons/dark/linux.svg" width="90" alt="Linux: btw"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/kali.svg"><img src="./assets/icons/dark/kali.svg" width="90" alt="Kali Linux: but legally"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/wireshark.svg"><img src="./assets/icons/dark/wireshark.svg" width="90" alt="Wireshark: nosy fish"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/burp.svg"><img src="./assets/icons/dark/burp.svg" width="90" alt="Burp Suite: excuse me"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/openssl.svg"><img src="./assets/icons/dark/openssl.svg" width="90" alt="OpenSSL: shhh"></picture>
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/icons/light/ceh.svg"><img src="./assets/icons/dark/ceh.svg" width="90" alt="CEH: has a receipt"></picture>
-</p>
-
 <details>
 <summary><b>🚨 FREE RAM, CLICK HERE 🚨</b></summary>
 <br />
